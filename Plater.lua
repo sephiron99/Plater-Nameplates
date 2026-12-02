@@ -8152,6 +8152,8 @@ end
 			end
 		else
 			unitFrame.softInteractIconFrame:Hide()
+			--the icon texture is parented to the plateFrame, hiding its frame does not hide it
+			unitFrame.softInteractIcon:Hide()
 		end
 	end
 
